@@ -1260,7 +1260,7 @@
     "descriptionEn": "A full GB/T 9704 workflow for Chinese official documents in .docx: generate blank templates for 27 document types, turn Markdown drafts into formatted documents, check and repair formatting item by item, revise content with native tracked changes and comments, and inject the letterhead, footer block and page numbers - 32 CLI commands, with page margins, line spacing, fonts and issuing-office details configured in Settings. Agents call it as python -m gongwen, so the host needs Python 3.10+ plus the dependencies in requirements.txt (python-docx and others); the plugin opens no network and no database, and documents stay on the local machine.",
     "repo": "https://github.com/linhut/gongwen-skill",
     "npm": "gongwen-skill",
-    "version": "2.32.0",
+    "version": "2.32.1",
     "category": "tools",
     "subcategory": "dev"
   },
